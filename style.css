@@ -24,3 +24,12 @@ dt{font-weight:600;margin-top:10px}dd{margin:2px 0 0 0;color:#cfd6e4}
 table{border-collapse:collapse;width:100%}td{padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{width:70px}
 footer{text-align:center;padding:24px;color:var(--muted)}footer a{color:var(--accent)}
 @media print{body{background:#fff;color:#000}.toc,footer{display:none}.card{border-color:#ccc;background:#fff;break-inside:avoid}.note{background:#f2f5fb;color:#000}}
+.green{color:#3ddc84;font-weight:600}.yellow{color:#ffd23f;font-weight:600}
+figure.wide .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:8px}
+figure.wide .scroll img{width:auto;max-width:none;height:auto;min-width:100%}
+@media (max-width:900px){figure.wide .scroll img{height:110px}}
+#meters figure.wide .scroll img{height:auto;width:900px}
+ol.labels{padding-left:0;list-style:none;counter-reset:l}
+ol.labels li{counter-increment:l;position:relative;padding-left:34px}
+ol.labels li::before{content:counter(l);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:#ffd23f;color:#000;font:700 .8rem/24px system-ui;text-align:center}
+ol.labels.alpha li::before{content:counter(l,upper-alpha)}
