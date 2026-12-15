@@ -33,3 +33,13 @@ ol.labels{padding-left:0;list-style:none;counter-reset:l}
 ol.labels li{counter-increment:l;position:relative;padding-left:34px}
 ol.labels li::before{content:counter(l);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:#ffd23f;color:#000;font:700 .8rem/24px system-ui;text-align:center}
 ol.labels.alpha li::before{content:counter(l,upper-alpha)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;counter-reset:none}
+.step{background:#11141a;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.step svg{width:52px;height:52px}
+.step span{font-size:.85rem;color:var(--muted)}
+.meterguide{margin-top:10px}
+.meterguide{display:flex;gap:10px;justify-content:space-around;background:#11141a;border:1px solid var(--line);border-radius:12px;padding:12px 6px}
+.meterguide div{display:flex;flex-direction:column;align-items:center;text-align:center;flex:1;font-size:.85rem}
+.meterguide small{color:var(--muted);font-size:.75rem}
+.meterguide .bar{width:18px;height:90px;background:#2a2f3a;border-radius:3px;position:relative;overflow:hidden;margin-bottom:6px}
+.meterguide .bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--h);background:var(--c)}
