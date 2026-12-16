@@ -8,158 +8,226 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-console" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 8v8M12 8v8M17 8v8" stroke="currentColor" stroke-width="1.5"/><rect x="5.5" y="10" width="3" height="2" fill="currentColor"/><rect x="10.5" y="13" width="3" height="2" fill="currentColor"/><rect x="15.5" y="9" width="3" height="2" fill="currentColor"/></symbol>
+  <symbol id="i-iface" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="17" cy="12" r="2" fill="currentColor"/></symbol>
+  <symbol id="i-pc" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="11" width="16" height="3" fill="currentColor"/><path d="M8 21h8M12 16v5" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="12" r="1.5" fill="currentColor"/><path d="M6 12h7" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wav" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 14h1.5l1-3 2 6 1.5-5 1 2H17" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12l3.5 3.5L17 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bar" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="1.6" fill="currentColor"/><path d="M10 12h3M15 12h4" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-rec" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="currentColor"/></symbol>
+  <symbol id="i-meters" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="10" width="3" height="11"/><rect x="8" y="5" width="3" height="16"/><rect x="13" y="12" width="3" height="9"/><rect x="18" y="7" width="3" height="14"/></g></symbol>
+  <symbol id="i-mixer" viewBox="0 0 24 24"><path d="M6 3v18M12 3v18M18 3v18" stroke="currentColor" stroke-width="2"/><rect x="3.5" y="13" width="5" height="3" rx="1" fill="currentColor"/><rect x="9.5" y="7" width="5" height="3" rx="1" fill="currentColor"/><rect x="15.5" y="15" width="5" height="3" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 <header class="top">
   <h1>Multitrack Recording Guide</h1>
   <p class="sub">REAPER + MT Dashboard, for sound volunteers</p>
 </header>
 
 <nav class="toc" aria-label="Contents">
-  <a href="#quick">Quick start</a>
-  <a href="#open">Open the dashboard</a>
-  <a href="#new">New session</a>
-  <a href="#record">Record</a>
-  <a href="#playback">Play back</a>
-  <a href="#previous">Previous sessions</a>
-  <a href="#meters">Meters page</a>
-  <a href="#mixer">Mixer</a>
-  <a href="#save">Save &amp; move</a>
-  <a href="#help">Troubleshooting</a>
+  <a href="#connect">Setup</a>
+  <a href="#timeline">At a glance</a>
+  <a href="#before">Before</a>
+  <a href="#bar">Button bar</a>
+  <a href="#during">During</a>
+  <a href="#record">1 Record</a>
+  <a href="#meters">2 Meters</a>
+  <a href="#mixer">3 Mixer</a>
+  <a href="#playback">4 Playback</a>
+  <a href="#sessions">Sessions</a>
+  <a href="#move">Move a session</a>
+  <a href="#help">Help</a>
 </nav>
 
 <main>
 
-<section id="quick" class="card quick">
+<section class="card quick">
   <h2>Quick start</h2>
-  <ol>
-    <li>Turn on the audio interface, then open <b>REAPER</b>.</li>
-    <li>Press <kbd>F12</kbd> to open the dashboard.</li>
-    <li>Check every input you need is moving on the meters.</li>
-    <li>Press <b>REC</b> (or <kbd>F9</kbd>). The clock turns <span class="red">red</span>.</li>
-    <li>When the service ends, press <b>REC</b> again or <b>STOP</b>.</li>
-    <li>Press <b>SAVE</b>. Done.</li>
+  <div class="flow">
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="28" rx="3" fill="none" stroke="#4c8dff" stroke-width="3"/><rect x="8" y="26" width="32" height="7" fill="#4c8dff"/><path d="M18 42h12M24 36v6" stroke="#4c8dff" stroke-width="3"/></svg><b>1. Open REAPER</b><span>Dashboard is the dark panel at the bottom. Gone? <kbd>F12</kbd></span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h14l4 5h18v23H6z" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linejoin="round"/><path d="M24 23v12M18 29h12" stroke="#ffd23f" stroke-width="3"/></svg><b>2. New session</b><span>SESSIONS &rsaquo; NEW SESSION &rsaquo; YES. Named by date for you, same tracks as last time.</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#3ddc84"><rect x="6" y="20" width="6" height="22"/><rect x="15" y="12" width="6" height="30"/><rect x="24" y="24" width="6" height="18"/><rect x="33" y="16" width="6" height="26"/></g><rect x="15" y="8" width="6" height="6" fill="#ffd23f"/></svg><b>3. Check meters</b><span>2 METERS: each meter in its track colour, yellow loud, red tell the engineer</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="#ff4d4d"/><circle cx="24" cy="24" r="20" fill="none" stroke="#ff4d4d" stroke-width="2" opacity=".5"/></svg><b>4. Record</b><span>ARM ALL + REC when the service starts. A blinking REC timer shows the take length.</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h24l6 6v30H10z" fill="none" stroke="#4c8dff" stroke-width="3" stroke-linejoin="round"/><rect x="16" y="6" width="14" height="10" fill="#4c8dff"/><rect x="16" y="26" width="18" height="12" fill="none" stroke="#4c8dff" stroke-width="3"/></svg><b>5. Stop</b><span>STOP RECORDING, then YES, STOP RECORDING. It saves itself.</span></div>
+  </div>
+</section>
+
+<section id="connect" class="card">
+  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-iface"/></svg>How it all connects</h2>
+  <p>Every mic on stage gets its own track in REAPER, so the whole service can be mixed again later.</p>
+  <div class="sigflow" role="img" aria-label="Signal flow: stage mics to console to audio interface to the REAPER computer to the recording drive. Playback goes back to the console on the same channel numbers.">
+    <div class="node"><svg style="color:#ff9f43"><use href="#i-mic"/></svg><b>Stage</b><small>mics &amp; instruments</small></div>
+    <svg class="arr"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#4c8dff"><use href="#i-console"/></svg><b>Console</b><small>engineer sets gain</small></div>
+    <svg class="arr"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#ffd23f"><use href="#i-iface"/></svg><b>Interface</b><small>up to 64 channels</small></div>
+    <svg class="arr"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#3ddc84"><use href="#i-pc"/></svg><b>REAPER</b><small>1 track per channel</small></div>
+    <svg class="arr"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#c792ea"><use href="#i-drive"/></svg><b>Drive</b><small>one .wav per track</small></div>
+  </div>
+  <div class="loop"><svg><use href="#i-play"/></svg><span><b>Playback</b> goes back the other way: track 5 comes out on console channel 5. That's how the band can be heard again without being on stage (virtual soundcheck).</span></div>
+</section>
+
+<section id="timeline" class="card">
+  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>A service at a glance</h2>
+  <ol class="tl">
+    <li><span class="dot" style="--c:#4c8dff"></span><b>Arrive</b><small>Open REAPER, SESSIONS &rsaquo; NEW SESSION</small></li>
+    <li><span class="dot" style="--c:#3ddc84"></span><b>Soundcheck</b><small>2 METERS: every channel moving, check time left</small></li>
+    <li><span class="dot" style="--c:#ffd23f"></span><b>Just before</b><small>RESET MAX</small></li>
+    <li><span class="dot rec" style="--c:#ff4d4d"></span><b>Service starts</b><small>ARM ALL + REC, leave it running</small></li>
+    <li><span class="dot" style="--c:#ff9f43"></span><b>Each song / sermon</b><small>MARKER</small></li>
+    <li><span class="dot" style="--c:#ff4d4d"></span><b>Service ends</b><small>STOP RECORDING &rsaquo; YES, STOP RECORDING</small></li>
+    <li><span class="dot" style="--c:#3ddc84"></span><b>Listen back</b><small>4 PLAYBACK, LATEST take is picked for you</small></li>
   </ol>
 </section>
 
-<section id="open" class="card">
-  <h2>1. Open the dashboard</h2>
-  <p>The dashboard normally opens by itself when REAPER starts. If it is closed or hidden, press <kbd>F12</kbd>. Pressing it again while the dashboard is open does nothing, so it is safe to press.</p>
-  <figure class="shot" data-src="images/dashboard.png"><figcaption>The dashboard docked at the bottom of REAPER</figcaption></figure>
-  <p>Across the top is the <b>transport bar</b>: REC, STOP, PLAY, ARM ALL, DISARM ALL, MARKER, SAVE, the page buttons, and the clock on the right.</p>
+<section id="before" class="card">
+  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-check"/></svg>Before the service</h2>
+  <ol>
+    <li><b>Open REAPER.</b> The MT Dashboard opens at the bottom by itself. If it doesn't, or you closed it, press <kbd>F12</kbd>.</li>
+    <li><b>Start a session.</b> Click <b>SESSIONS &rsaquo; NEW SESSION</b>, then <b>YES, START NEW SESSION</b>. It is named by date for you (e.g. <code>2026-12-20 Sunday AM</code>) and keeps the same tracks as last time, so there is nothing to type. (Very first time only: click <b>+32 TRACKS</b> twice.)</li>
+    <li><b>Check levels.</b> Click <b>2 METERS</b> during soundcheck. Every channel in use should move. Each meter has the same colour as its track in REAPER (tracks with no colour are <span class="green">green</span>); near the top it turns <span class="yellow">yellow</span> on loud parts and then <span class="red">red</span>. If a channel keeps hitting red, tell the sound engineer (gain is set at the console, not here).
+    <div class="meterguide" aria-label="Meter colour guide">
+      <div><span class="bar" style="--h:45%;--c:#3ddc84"></span><b class="green">Good</b><small>mostly green</small></div>
+      <div><span class="bar" style="--h:75%;--c:linear-gradient(#ffd23f 0 25%,#3ddc84 25%)"></span><b class="yellow">Loud</b><small>touching yellow is fine</small></div>
+      <div><span class="bar" style="--h:98%;--c:linear-gradient(#ff4d4d 0 12%,#ffd23f 12% 35%,#3ddc84 35%)"></span><b class="red">Too hot</b><small>tell the engineer</small></div>
+      <div><span class="bar" style="--h:0%;--c:#3ddc84"></span><b>Not moving</b><small>check the mic/cable</small></div>
+    </div></li>
+    <li><b>Check the time left</b> (box 10 on the button bar): how long you can record on the drive with the channels that are armed. <span class="yellow">Yellow</span> = under 2 hours, blinking <span class="red">red</span> = under 30 minutes: tell the tech lead before the service.</li>
+    <li>Click <b>RESET MAX</b> just before the service, so the peak lights start clean.</li>
+  </ol>
 </section>
 
-<section id="new" class="card">
-  <h2>2. Start a new session</h2>
-  <ol>
-    <li>In REAPER choose <b>File &rsaquo; New project</b> (or open the service template if one is set up).</li>
-    <li>Choose <b>File &rsaquo; Save project as&hellip;</b> and name it with the date and service, e.g. <code>2026-12-20 Sunday AM</code>.</li>
-    <li>Tick <b>Create subdirectory for project</b> so the recordings land in their own folder.</li>
+<section id="bar" class="card">
+  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-bar"/></svg>The button bar (the same on every page)</h2>
+  <figure class="shot wide"><div class="scroll"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12" loading="lazy"></div><figcaption>Swipe sideways to see the whole bar</figcaption></figure>
+  <ol class="labels">
+    <li><b>ARM ALL + REC</b>: start recording on every channel that has an input. While recording it says STOP RECORDING, and it asks before stopping.</li>
+    <li><b>STOP</b></li>
+    <li><b>PLAY</b>. The <kbd>Space</kbd> bar also plays and stops.</li>
+    <li><b>ARM ALL / DISARM ALL</b>: arm or disarm without recording.</li>
+    <li><b>MARKER</b>: drop a marker now (start of each song, sermon, etc.).</li>
+    <li><b>SAVE</b>: save now. Sessions also save themselves after every take.</li>
+    <li><b>SESSIONS</b>: start a new dated session or open an earlier one.</li>
+    <li><b>ADD TRACK, +8, +32</b>: add tracks on the next free inputs. Setup only.</li>
+    <li><b>Pages</b>: 1 RECORD, 2 METERS, 3 MIXER, 4 PLAYBACK.</li>
+    <li><b>Time left</b>: recording time left on the drive = free space &divide; (armed channels &times; sample rate &times; bit depth). It updates as you arm or disarm, and shows the free space and channel count underneath.</li>
+    <li><b>RESET MAX</b>: clears the peak lights. Orange means some channels peaked (count shown).</li>
+    <li><b>Clock</b>: white = stopped, <span class="green">green</span> = playing. While recording it becomes a blinking <span class="red">REC</span> timer showing how long the take is.</li>
   </ol>
-  <p class="note">The dashboard warns you if you try to record into a project that has never been saved.</p>
+  <p class="note">Meters are in groups of 8 with a small gap between groups, to make counting easy.</p>
+</section>
+
+<section id="during" class="card">
+  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>During the service</h2>
+  <dl>
+    <dt>Start</dt><dd>Click <b>ARM ALL + REC</b> when the service begins. The clock becomes a blinking REC timer (A below). Leave it running the whole service; don't stop between songs. If the session was never saved, it is saved as a dated session first, automatically.</dd>
+    <dt>Markers</dt><dd>Click <b>MARKER</b> at the start of each song or part. It makes them easy to find later.</dd>
+    <dt>Watch the meters</dt><dd>On <b>1 RECORD</b> or <b>2 METERS</b>. A channel number or peak light that turns red hit the top: tell the engineer.</dd>
+    <dt>End</dt><dd>Click <b>STOP RECORDING</b>. The dashboard asks <i>Stop recording?</i> Click <b>YES, STOP RECORDING</b> (B). Clicked by mistake? Click <b>KEEP RECORDING</b> (C) or press <kbd>Esc</kbd>, and nothing is lost. The take saves itself; no other boxes appear.</dd>
+  </dl>
+  <figure class="shot wide"><div class="scroll"><img src="images/stop-recording.png" alt="REC timer (A) and the Stop recording question with YES, STOP RECORDING (B) and KEEP RECORDING (C)" loading="lazy"></div></figure>
 </section>
 
 <section id="record" class="card">
-  <h2>3. Record</h2>
-  <figure class="shot" data-src="images/record.png"><figcaption>Record page: meters with names and arm buttons</figcaption></figure>
-  <ol>
-    <li>Open the <b>Record</b> page.</li>
-    <li>Look at the meters while the band plays. Every input in use should move. Keep the peaks out of the <span class="red">red</span> (above &minus;6&nbsp;dB). Ask the sound engineer to turn the gain down if a channel keeps hitting red.</li>
-    <li>Press <b>REC</b> or <kbd>F9</kbd>. This arms every track and starts recording. The clock turns red.</li>
-    <li>Press <b>MARKER</b> at the start of each song or sermon if you want to find it quickly later.</li>
-    <li>To stop, press <b>REC</b> again, <b>STOP</b>, or <kbd>F10</kbd>.</li>
-    <li>Press <b>SAVE</b>.</li>
-  </ol>
-  <p class="note">Peak lights stay red until you press <b>RESET MAX</b>. Press it after soundcheck so you only see clips from the real service.</p>
-</section>
-
-<section id="playback" class="card">
-  <h2>4. Play back what you recorded</h2>
-  <figure class="shot" data-src="images/playback.png"><figcaption>Playback page</figcaption></figure>
-  <ol>
-    <li>Open the <b>Playback</b> page.</li>
-    <li>Pick the take you just recorded and press <b>PLAY</b>. Press <b>STOP</b> to stop.</li>
-    <li>Click in the timeline (or on a marker) to jump to a song.</li>
-  </ol>
-  <p class="note">Playback sends each track back to the same-numbered output, so the console hears it exactly like the live band (virtual soundcheck). Make sure the console channels are switched to the playback source first.</p>
-</section>
-
-<section id="previous" class="card">
-  <h2>5. Open a previous session</h2>
-  <figure class="shot" data-src="images/open-session.png"><figcaption>Open previous session window</figcaption></figure>
-  <ol>
-    <li>Open the <b>Sessions</b> window from the dashboard.</li>
-    <li>Pick a session from the list (newest first) and open it.</li>
-    <li>If REAPER asks to save the current project, choose <b>Save</b> unless you are sure you don't need it.</li>
+  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>Page 1 RECORD</h2>
+  <figure class="shot"><img src="images/record.png" alt="Record page with labels A to D" loading="lazy"></figure>
+  <ol class="labels alpha">
+    <li><b>Record button</b> for that channel. Red = armed (will record). Click to arm or disarm one channel.</li>
+    <li><b>Numbers</b>: green = level now, white = recent peak, blue = highest since RESET MAX.</li>
+    <li><b>Meter and dB scale</b>, in the track's colour. Yellow loud, red too hot. White line = recent peak, blue line = highest.</li>
+    <li><b>Channel number and track name.</b> Hover a meter for its full name and levels.</li>
   </ol>
 </section>
 
 <section id="meters" class="card">
-  <h2>6. Meters-only page</h2>
-  <figure class="shot" data-src="images/meters.png"><figcaption>Meters-only page: one long row, channel numbers only</figcaption></figure>
-  <p>A clean page with one long row of meters and just the channel number under each. Use it during the service to keep an eye on levels.</p>
+  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-meters"/></svg>Page 2 METERS</h2>
+  <p>The page to leave up during the service.</p>
+  <figure class="shot wide"><div class="scroll"><img src="images/meters.png" alt="Meters page: one long row of meters in groups of 8" loading="lazy"></div></figure>
+  <p>Every input on one long row, in groups of 8, with just the channel number under each, in the track's colour. Yellow loud, red too hot. A red outline or red number means it hit the top since the last RESET MAX.</p>
 </section>
 
 <section id="mixer" class="card">
-  <h2>7. Mixer (groups of 16)</h2>
-  <figure class="shot" data-src="images/mixer.png"><figcaption>Mixer page showing channels 1&ndash;16</figcaption></figure>
-  <p>The mixer shows 16 channels at a time. Tap a group header to pick a bank:</p>
-  <ul>
-    <li><b>1&ndash;8</b> or <b>9&ndash;16</b> shows channels 1&ndash;16</li>
-    <li><b>17&ndash;24</b> or <b>25&ndash;32</b> shows channels 17&ndash;32</li>
-    <li>and so on for 33&ndash;48 and 49&ndash;64</li>
-  </ul>
-  <p>Each channel has mute, solo, pan and a volume fader. Right-click a fader or pan to reset it.</p>
-  <p class="note">The mixer only changes playback. It does not change what gets recorded.</p>
+  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-mixer"/></svg>Page 3 MIXER</h2>
+  <figure class="shot"><img src="images/mixer.png" alt="Mixer page with labels A to E" loading="lazy"></figure>
+  <ol class="labels alpha">
+    <li><b>Groups of 8.</b> Click any group to show its bank of 16: 1&ndash;8 or 9&ndash;16 shows 1&ndash;16, 17&ndash;24 or 25&ndash;32 shows 17&ndash;32, and so on.</li>
+    <li><b>Bank buttons</b>: the same choice (1&ndash;16, 17&ndash;32, &hellip;).</li>
+    <li><b>M</b> mute, <b>S</b> solo, and pan (drag; <b>double-click = centre</b>).</li>
+    <li><b>Fader</b>: drag. <b>Double-click = back to 0&nbsp;dB.</b></li>
+    <li><b>Channel number and name.</b></li>
+  </ol>
+  <p class="note">The strips grow to fill the window. The mixer only changes playback; it never changes what gets recorded.</p>
 </section>
 
-<section id="save" class="card">
-  <h2>8. Save to a new location (and move the recordings)</h2>
-  <p>Use this when a session needs to go to a different drive or folder, for example onto the archive drive. Moving the recordings means the old folder doesn't keep a second copy taking up space.</p>
-  <figure class="shot" data-src="images/save-as.png"><figcaption>REAPER's Save project as window</figcaption></figure>
-  <ol>
-    <li>Choose <b>File &rsaquo; Save project as&hellip;</b></li>
-    <li>Browse to the new location and give the project a name.</li>
-    <li>Tick <b>Create subdirectory for project</b>.</li>
-    <li>Tick <b>Copy all media into project directory</b> and set it to <b>Move</b> (not Copy).</li>
-    <li>Click <b>Save</b>. Wait until it finishes before closing REAPER.</li>
+<section id="playback" class="card">
+  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-play"/></svg>Page 4 PLAYBACK</h2>
+  <p>Listen back to what you just recorded.</p>
+  <figure class="shot wide"><div class="scroll"><img src="images/playback.png" alt="Playback page with labels A to I" loading="lazy"></div><figcaption>Swipe sideways to see the whole page</figcaption></figure>
+  <ol class="labels alpha">
+    <li><b>Takes</b>: one row per recording. LATEST is the one you just made and is picked automatically when you stop. Click a take to jump to its start.</li>
+    <li><b>PREV TAKE</b></li>
+    <li><b>START</b> of the take</li>
+    <li><b>&minus;10 s</b>: back 10 seconds</li>
+    <li><b>PLAY / PAUSE</b></li>
+    <li><b>STOP</b></li>
+    <li><b>+10 s</b>: forward 10 seconds</li>
+    <li><b>NEXT TAKE</b></li>
+    <li><b>Timeline</b>: click or drag to jump. Yellow lines are your markers. The time in the take is shown top right.</li>
   </ol>
-  <p class="note">Only move a session you have finished recording. Don't unplug the drive while it is saving.</p>
+  <p class="note"><b>Can't hear it?</b> Playback comes out of the console on the same channel numbers. Ask the engineer to switch those channels to playback (virtual soundcheck).</p>
+</section>
+
+<section id="sessions" class="card">
+  <h2><svg class="hi" style="color:#ffd23f"><use href="#i-folder"/></svg>SESSIONS: new session, or open an earlier recording</h2>
+  <figure class="shot wide"><div class="scroll"><img src="images/open-session.png" alt="Sessions window with labels A to E" loading="lazy"></div></figure>
+  <ol class="labels alpha">
+    <li>Click a session to open it. Dated sessions come first (newest at the top), then other recent ones. The current session is saved before switching, without asking.</li>
+    <li><b>NEW SESSION</b>: asks first (<b>YES, START NEW SESSION</b> or <b>CANCEL</b>), then makes a new dated session with the same tracks and none of the old recordings.</li>
+    <li><b>CHANGE FOLDER</b>: where new sessions are kept (tech lead only).</li>
+    <li><b>BROWSE&hellip;</b> finds one that isn't listed.</li>
+    <li><b>CLOSE</b> (or press <kbd>Esc</kbd>).</li>
+  </ol>
+  <p class="note">Not available while recording.</p>
+</section>
+
+<section id="move" class="card">
+  <h2><svg class="hi" style="color:#ffd23f"><use href="#i-drive"/></svg>Move a session to another drive (tech lead)</h2>
+  <p><b>New sessions:</b> <b>SESSIONS &rsaquo; CHANGE FOLDER</b> and pick the drive. Every new session goes there from then on.</p>
+  <p><b>An existing session and its recordings:</b></p>
+  <div class="movediag" role="img" aria-label="Move: the .wav files leave the old folder and go to the new folder, so the old drive gets its space back. Copy would leave a second set behind.">
+    <div class="drv"><div class="lbl"><svg><use href="#i-drive"/></svg>Old drive</div><div class="fold"><span class="fn"><svg class="f"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files ghost"><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg></div><small>empty afterwards, space freed</small></div></div>
+    <div class="mv"><svg><use href="#i-arrow"/></svg><b>Move</b></div>
+    <div class="drv new"><div class="lbl"><svg><use href="#i-drive"/></svg>New drive</div><div class="fold"><span class="fn"><svg class="f"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files"><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg></div><small>.rpp + every .wav</small></div></div>
+  </div>
+  <p class="note">Tick <b>Move</b>, not <i>Copy</i>. Copy leaves a second full set of recordings on the old drive.</p>
+  <ol>
+    <li>Stop recording and playback. In REAPER click <b>File &rsaquo; Save project as&hellip;</b></li>
+    <li>Go to the new folder (e.g. the external drive) and type the session name.</li>
+    <li>Tick <b>Create subdirectory for project</b> and <b>Move all media into project directory</b>. Leave <i>Copy all media</i> unticked: Move takes the recordings out of the old folder, so they don't use up space there.</li>
+    <li>Click <b>Save</b> and wait until it finishes (64 channels can take a minute).</li>
+    <li>Check the new folder has all the .wav files before deleting anything from the old drive.</li>
+  </ol>
 </section>
 
 <section id="help" class="card">
-  <h2>Troubleshooting</h2>
+  <h2><svg class="hi" style="color:#ff9f43"><use href="#i-help"/></svg>If something goes wrong</h2>
   <dl>
-    <dt>The dashboard is gone</dt><dd>Press <kbd>F12</kbd>.</dd>
-    <dt>No meters move</dt><dd>Check the interface is on and connected, then restart REAPER. In <b>Options &rsaquo; Preferences &rsaquo; Audio &rsaquo; Device</b>, check the right interface is selected.</dd>
-    <dt>One channel is silent</dt><dd>Check the cable and the console's output for that channel. Its meter should move when someone speaks into the mic.</dd>
-    <dt>REC does nothing</dt><dd>Save the project first (<b>SAVE</b>), then press REC again.</dd>
-    <dt>Something else</dt><dd>Don't delete anything. Stop recording, press SAVE, and contact the tech lead.</dd>
+    <dt>Dashboard disappeared</dt><dd>Press <kbd>F12</kbd>. Pressing it while the dashboard is open does nothing, so it's safe.</dd>
+    <dt>Meters don't move</dt><dd>Check the interface is on and connected, then REAPER <b>Options &rsaquo; Preferences &rsaquo; Audio &rsaquo; Device</b>.</dd>
+    <dt>Clicked something odd or recorded into the wrong session</dt><dd>Don't delete anything. Click <b>SAVE</b> and tell the tech lead.</dd>
   </dl>
-</section>
-
-<section class="card keys">
-  <h2>Keyboard shortcuts</h2>
-  <table>
-    <tr><td><kbd>F9</kbd></td><td>Record (arms everything). Press again to stop.</td></tr>
-    <tr><td><kbd>F10</kbd></td><td>Stop</td></tr>
-    <tr><td><kbd>F11</kbd></td><td>Disarm all tracks</td></tr>
-    <tr><td><kbd>F12</kbd></td><td>Open the dashboard</td></tr>
-    <tr><td><kbd>Space</kbd></td><td>Play / stop</td></tr>
-  </table>
 </section>
 
 </main>
 <footer><a href="qr.html">Print the QR code</a></footer>
 
-<script>
-// Show the screenshot if it exists, otherwise a placeholder box.
-document.querySelectorAll('figure.shot').forEach(function (f) {
-  var img = new Image();
-  img.alt = f.querySelector('figcaption').textContent;
-  img.loading = 'lazy';
-  img.onload = function () { f.classList.add('has-img'); f.insertBefore(img, f.firstChild); };
-  img.onerror = function () { f.classList.add('placeholder'); };
-  img.src = f.dataset.src;
-});
-</script>
 </body>
 </html>
