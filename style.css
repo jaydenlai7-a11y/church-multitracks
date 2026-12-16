@@ -17,7 +17,13 @@ code{background:#22262f;padding:1px 5px;border-radius:4px}
 .red{color:var(--red);font-weight:600}
 .note{background:#1f2533;border-left:4px solid var(--accent);padding:10px 12px;border-radius:6px;color:#cfd6e4;font-size:.95rem}
 figure.shot{margin:12px 0}
-figure.shot img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+figure.shot{text-align:center}
+figure.shot img{display:block;margin:0 auto;width:100%;height:auto;max-width:var(--mw,100%);border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
+figure.shot .hint{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;overflow:auto;-webkit-overflow-scrolling:touch;padding:48px 12px 12px}
+.lb.open{display:block}
+.lb img{display:block;margin:0 auto;max-width:none;height:auto;border-radius:6px}
+.lb button{position:fixed;top:8px;right:10px;z-index:51;background:#22262f;color:#fff;border:1px solid #555;border-radius:999px;padding:6px 14px;font:600 .95rem system-ui}
 figure.placeholder::before{content:"Screenshot coming soon";display:flex;align-items:center;justify-content:center;aspect-ratio:16/7;border:2px dashed var(--line);border-radius:8px;color:var(--muted);font-size:.9rem}
 figcaption{color:var(--muted);font-size:.85rem;margin-top:4px;text-align:center}
 dt{font-weight:600;margin-top:10px}dd{margin:2px 0 0 0;color:#cfd6e4}
@@ -25,10 +31,6 @@ table{border-collapse:collapse;width:100%}td{padding:6px 4px;border-bottom:1px s
 footer{text-align:center;padding:24px;color:var(--muted)}footer a{color:var(--accent)}
 @media print{body{background:#fff;color:#000}.toc,footer{display:none}.card{border-color:#ccc;background:#fff;break-inside:avoid}.note{background:#f2f5fb;color:#000}}
 .green{color:#3ddc84;font-weight:600}.yellow{color:#ffd23f;font-weight:600}
-figure.wide .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:8px}
-figure.wide .scroll img{width:auto;max-width:none;height:auto;min-width:100%}
-@media (max-width:900px){figure.wide .scroll img{height:110px}}
-#meters figure.wide .scroll img{height:auto;width:900px}
 ol.labels{padding-left:0;list-style:none;counter-reset:l}
 ol.labels li{counter-increment:l;position:relative;padding-left:34px}
 ol.labels li::before{content:counter(l);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:#ffd23f;color:#000;font:700 .8rem/24px system-ui;text-align:center}
@@ -76,3 +78,27 @@ ol.tl .dot.rec{animation:blink 1.2s infinite}
 @media (max-width:420px){.movediag{flex-direction:column;align-items:stretch}.movediag .mv{flex-direction:row;justify-content:center;gap:6px}.movediag .mv svg{transform:rotate(90deg)}}
 @media print{.hi{border-color:#ccc;background:#fff}.sigflow .node,.movediag .drv{background:#fff}}
 .movediag .fn{display:flex;align-items:center;gap:6px}
+/* wide bars shown as two stacked halves so labels stay legible */
+figure.split .half{overflow:hidden;border-radius:6px;border:1px solid var(--line);margin:0 auto 4px}
+figure.split .half img{width:200%;max-width:none;border:0;border-radius:0}
+figure.split .half.r img{margin-left:-100%}
+/* compact quick start */
+.flow{grid-template-columns:repeat(5,1fr);gap:8px}
+.step{padding:10px 8px}
+.step svg{width:40px;height:40px}
+.step b{font-size:.95rem}
+.step span{font-size:.8rem;line-height:1.35}
+@media (max-width:700px){.flow{grid-template-columns:1fr;gap:6px}.step{flex-direction:row;text-align:left;gap:10px;padding:8px 10px}.step svg{width:30px;height:30px;flex:0 0 30px}.step b{flex:0 0 108px;font-size:.92rem}}
+/* compact timeline: two columns on wide screens, tight rows everywhere */
+ol.tl li{margin:0 0 6px;flex-direction:row;flex-wrap:wrap;column-gap:8px;align-items:baseline}
+ol.tl b{font-size:.95rem}ol.tl small{font-size:.85rem}
+ol.tl .dot{width:12px;height:12px;left:4px;top:6px}
+ol.tl li{padding-left:26px}
+
+/* smaller meter guide */
+.meterguide{max-width:420px;padding:8px 4px;gap:4px}
+.meterguide .bar{height:56px;width:14px}
+.meterguide div{font-size:.8rem}
+/* smaller signal flow on phones */
+@media (max-width:600px){.sigflow{gap:2px}.sigflow .node{padding:6px 10px}.sigflow .node svg{width:26px;height:26px}.sigflow .arr{width:14px;height:14px;flex-basis:14px}}
+.movediag{max-width:560px}
