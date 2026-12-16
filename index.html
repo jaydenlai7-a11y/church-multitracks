@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Multitrack Recording Guide</title>
 <meta name="description" content="Step-by-step guide for volunteers: multitrack recording and playback in REAPER with the MT Dashboard.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -50,33 +50,33 @@
 <section class="card quick">
   <h2>Quick start</h2>
   <div class="flow">
-    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="28" rx="3" fill="none" stroke="#4c8dff" stroke-width="3"/><rect x="8" y="26" width="32" height="7" fill="#4c8dff"/><path d="M18 42h12M24 36v6" stroke="#4c8dff" stroke-width="3"/></svg><b>1. Open REAPER</b><span>Dashboard is the dark panel at the bottom. Gone? <kbd>F12</kbd></span></div>
-    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h14l4 5h18v23H6z" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linejoin="round"/><path d="M24 23v12M18 29h12" stroke="#ffd23f" stroke-width="3"/></svg><b>2. New session</b><span>SESSIONS &rsaquo; NEW SESSION &rsaquo; YES. Named by date for you, same tracks as last time.</span></div>
-    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#3ddc84"><rect x="6" y="20" width="6" height="22"/><rect x="15" y="12" width="6" height="30"/><rect x="24" y="24" width="6" height="18"/><rect x="33" y="16" width="6" height="26"/></g><rect x="15" y="8" width="6" height="6" fill="#ffd23f"/></svg><b>3. Check meters</b><span>2 METERS: each meter in its track colour, yellow loud, red tell the engineer</span></div>
-    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="#ff4d4d"/><circle cx="24" cy="24" r="20" fill="none" stroke="#ff4d4d" stroke-width="2" opacity=".5"/></svg><b>4. Record</b><span>ARM ALL + REC when the service starts. A blinking REC timer shows the take length.</span></div>
-    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h24l6 6v30H10z" fill="none" stroke="#4c8dff" stroke-width="3" stroke-linejoin="round"/><rect x="16" y="6" width="14" height="10" fill="#4c8dff"/><rect x="16" y="26" width="18" height="12" fill="none" stroke="#4c8dff" stroke-width="3"/></svg><b>5. Stop</b><span>STOP RECORDING, then YES, STOP RECORDING. It saves itself.</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true" width="52" height="52"><rect x="4" y="8" width="40" height="28" rx="3" fill="none" stroke="#4c8dff" stroke-width="3"/><rect x="8" y="26" width="32" height="7" fill="#4c8dff"/><path d="M18 42h12M24 36v6" stroke="#4c8dff" stroke-width="3"/></svg><b>1. Open REAPER</b><span>Dashboard is the dark panel at the bottom. Gone? <kbd>F12</kbd></span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true" width="52" height="52"><path d="M6 12h14l4 5h18v23H6z" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linejoin="round"/><path d="M24 23v12M18 29h12" stroke="#ffd23f" stroke-width="3"/></svg><b>2. New session</b><span>SESSIONS &rsaquo; NEW SESSION &rsaquo; YES. Named by date for you, same tracks as last time.</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true" width="52" height="52"><g fill="#3ddc84"><rect x="6" y="20" width="6" height="22"/><rect x="15" y="12" width="6" height="30"/><rect x="24" y="24" width="6" height="18"/><rect x="33" y="16" width="6" height="26"/></g><rect x="15" y="8" width="6" height="6" fill="#ffd23f"/></svg><b>3. Check meters</b><span>2 METERS: each meter in its track colour, yellow loud, red tell the engineer</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true" width="52" height="52"><circle cx="24" cy="24" r="16" fill="#ff4d4d"/><circle cx="24" cy="24" r="20" fill="none" stroke="#ff4d4d" stroke-width="2" opacity=".5"/></svg><b>4. Record</b><span>ARM ALL + REC when the service starts. A blinking REC timer shows the take length.</span></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true" width="52" height="52"><path d="M10 6h24l6 6v30H10z" fill="none" stroke="#4c8dff" stroke-width="3" stroke-linejoin="round"/><rect x="16" y="6" width="14" height="10" fill="#4c8dff"/><rect x="16" y="26" width="18" height="12" fill="none" stroke="#4c8dff" stroke-width="3"/></svg><b>5. Stop</b><span>STOP RECORDING, then YES, STOP RECORDING. It saves itself.</span></div>
   </div>
 </section>
 
 <section id="connect" class="card">
-  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-iface"/></svg>How it all connects</h2>
+  <h2><svg class="hi" style="color:#4c8dff" width="26" height="26"><use href="#i-iface"/></svg>How it all connects</h2>
   <p>Every mic on stage gets its own track in REAPER, so the whole service can be mixed again later.</p>
   <div class="sigflow" role="img" aria-label="Signal flow: stage mics to console to audio interface to the REAPER computer to the recording drive. Playback goes back to the console on the same channel numbers.">
-    <div class="node"><svg style="color:#ff9f43"><use href="#i-mic"/></svg><b>Stage</b><small>mics &amp; instruments</small></div>
-    <svg class="arr"><use href="#i-arrow"/></svg>
-    <div class="node"><svg style="color:#4c8dff"><use href="#i-console"/></svg><b>Console</b><small>engineer sets gain</small></div>
-    <svg class="arr"><use href="#i-arrow"/></svg>
-    <div class="node"><svg style="color:#ffd23f"><use href="#i-iface"/></svg><b>Interface</b><small>up to 64 channels</small></div>
-    <svg class="arr"><use href="#i-arrow"/></svg>
-    <div class="node"><svg style="color:#3ddc84"><use href="#i-pc"/></svg><b>REAPER</b><small>1 track per channel</small></div>
-    <svg class="arr"><use href="#i-arrow"/></svg>
-    <div class="node"><svg style="color:#c792ea"><use href="#i-drive"/></svg><b>Drive</b><small>one .wav per track</small></div>
+    <div class="node"><svg style="color:#ff9f43" width="36" height="36"><use href="#i-mic"/></svg><b>Stage</b><small>mics &amp; instruments</small></div>
+    <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#4c8dff" width="36" height="36"><use href="#i-console"/></svg><b>Console</b><small>engineer sets gain</small></div>
+    <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#ffd23f" width="36" height="36"><use href="#i-iface"/></svg><b>Interface</b><small>up to 64 channels</small></div>
+    <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#3ddc84" width="36" height="36"><use href="#i-pc"/></svg><b>REAPER</b><small>1 track per channel</small></div>
+    <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
+    <div class="node"><svg style="color:#c792ea" width="36" height="36"><use href="#i-drive"/></svg><b>Drive</b><small>one .wav per track</small></div>
   </div>
-  <div class="loop"><svg><use href="#i-play"/></svg><span><b>Playback</b> goes back the other way: track 5 comes out on console channel 5. That's how the band can be heard again without being on stage (virtual soundcheck).</span></div>
+  <div class="loop"><svg width="36" height="36"><use href="#i-play"/></svg><span><b>Playback</b> goes back the other way: track 5 comes out on console channel 5. That's how the band can be heard again without being on stage (virtual soundcheck).</span></div>
 </section>
 
 <section id="timeline" class="card">
-  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>A service at a glance</h2>
+  <h2><svg class="hi" style="color:#ff4d4d" width="26" height="26"><use href="#i-rec"/></svg>A service at a glance</h2>
   <ol class="tl">
     <li><span class="dot" style="--c:#4c8dff"></span><b>Arrive</b><small>Open REAPER, SESSIONS &rsaquo; NEW SESSION</small></li>
     <li><span class="dot" style="--c:#3ddc84"></span><b>Soundcheck</b><small>2 METERS: every channel moving, check time left</small></li>
@@ -89,7 +89,7 @@
 </section>
 
 <section id="before" class="card">
-  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-check"/></svg>Before the service</h2>
+  <h2><svg class="hi" style="color:#3ddc84" width="26" height="26"><use href="#i-check"/></svg>Before the service</h2>
   <ol>
     <li><b>Open REAPER.</b> The MT Dashboard opens at the bottom by itself. If it doesn't, or you closed it, press <kbd>F12</kbd>.</li>
     <li><b>Start a session.</b> Click <b>SESSIONS &rsaquo; NEW SESSION</b>, then <b>YES, START NEW SESSION</b>. It is named by date for you (e.g. <code>2026-12-20 Sunday AM</code>) and keeps the same tracks as last time, so there is nothing to type. (Very first time only: click <b>+32 TRACKS</b> twice.)</li>
@@ -106,8 +106,8 @@
 </section>
 
 <section id="bar" class="card">
-  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-bar"/></svg>The button bar (the same on every page)</h2>
-  <figure class="shot wide"><div class="scroll"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12" loading="lazy"></div><figcaption>Swipe sideways to see the whole bar</figcaption></figure>
+  <h2><svg class="hi" style="color:#4c8dff" width="26" height="26"><use href="#i-bar"/></svg>The button bar (the same on every page)</h2>
+  <figure class="shot wide split"><div class="half"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12 (left half)" loading="lazy"></div><div class="half r"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12 (right half)" loading="lazy"></div></figure>
   <ol class="labels">
     <li><b>ARM ALL + REC</b>: start recording on every channel that has an input. While recording it says STOP RECORDING, and it asks before stopping.</li>
     <li><b>STOP</b></li>
@@ -126,19 +126,19 @@
 </section>
 
 <section id="during" class="card">
-  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>During the service</h2>
+  <h2><svg class="hi" style="color:#ff4d4d" width="26" height="26"><use href="#i-rec"/></svg>During the service</h2>
   <dl>
     <dt>Start</dt><dd>Click <b>ARM ALL + REC</b> when the service begins. The clock becomes a blinking REC timer (A below). Leave it running the whole service; don't stop between songs. If the session was never saved, it is saved as a dated session first, automatically.</dd>
     <dt>Markers</dt><dd>Click <b>MARKER</b> at the start of each song or part. It makes them easy to find later.</dd>
     <dt>Watch the meters</dt><dd>On <b>1 RECORD</b> or <b>2 METERS</b>. A channel number or peak light that turns red hit the top: tell the engineer.</dd>
     <dt>End</dt><dd>Click <b>STOP RECORDING</b>. The dashboard asks <i>Stop recording?</i> Click <b>YES, STOP RECORDING</b> (B). Clicked by mistake? Click <b>KEEP RECORDING</b> (C) or press <kbd>Esc</kbd>, and nothing is lost. The take saves itself; no other boxes appear.</dd>
   </dl>
-  <figure class="shot wide"><div class="scroll"><img src="images/stop-recording.png" alt="REC timer (A) and the Stop recording question with YES, STOP RECORDING (B) and KEEP RECORDING (C)" loading="lazy"></div></figure>
+  <figure class="shot wide" style="--mw:620px"><img src="images/stop-recording.png" alt="REC timer (A) and the Stop recording question with YES, STOP RECORDING (B) and KEEP RECORDING (C)" loading="lazy"></figure>
 </section>
 
 <section id="record" class="card">
-  <h2><svg class="hi" style="color:#ff4d4d"><use href="#i-rec"/></svg>Page 1 RECORD</h2>
-  <figure class="shot"><img src="images/record.png" alt="Record page with labels A to D" loading="lazy"></figure>
+  <h2><svg class="hi" style="color:#ff4d4d" width="26" height="26"><use href="#i-rec"/></svg>Page 1 RECORD</h2>
+  <figure class="shot" style="--mw:420px"><img src="images/record.png" alt="Record page with labels A to D" loading="lazy"></figure>
   <ol class="labels alpha">
     <li><b>Record button</b> for that channel. Red = armed (will record). Click to arm or disarm one channel.</li>
     <li><b>Numbers</b>: green = level now, white = recent peak, blue = highest since RESET MAX.</li>
@@ -148,15 +148,15 @@
 </section>
 
 <section id="meters" class="card">
-  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-meters"/></svg>Page 2 METERS</h2>
+  <h2><svg class="hi" style="color:#3ddc84" width="26" height="26"><use href="#i-meters"/></svg>Page 2 METERS</h2>
   <p>The page to leave up during the service.</p>
-  <figure class="shot wide"><div class="scroll"><img src="images/meters.png" alt="Meters page: one long row of meters in groups of 8" loading="lazy"></div></figure>
+  <figure class="shot wide" style="--mw:600px"><img src="images/meters.png" alt="Meters page: one long row of meters in groups of 8" loading="lazy"></figure>
   <p>Every input on one long row, in groups of 8, with just the channel number under each, in the track's colour. Yellow loud, red too hot. A red outline or red number means it hit the top since the last RESET MAX.</p>
 </section>
 
 <section id="mixer" class="card">
-  <h2><svg class="hi" style="color:#4c8dff"><use href="#i-mixer"/></svg>Page 3 MIXER</h2>
-  <figure class="shot"><img src="images/mixer.png" alt="Mixer page with labels A to E" loading="lazy"></figure>
+  <h2><svg class="hi" style="color:#4c8dff" width="26" height="26"><use href="#i-mixer"/></svg>Page 3 MIXER</h2>
+  <figure class="shot" style="--mw:480px"><img src="images/mixer.png" alt="Mixer page with labels A to E" loading="lazy"></figure>
   <ol class="labels alpha">
     <li><b>Groups of 8.</b> Click any group to show its bank of 16: 1&ndash;8 or 9&ndash;16 shows 1&ndash;16, 17&ndash;24 or 25&ndash;32 shows 17&ndash;32, and so on.</li>
     <li><b>Bank buttons</b>: the same choice (1&ndash;16, 17&ndash;32, &hellip;).</li>
@@ -168,9 +168,9 @@
 </section>
 
 <section id="playback" class="card">
-  <h2><svg class="hi" style="color:#3ddc84"><use href="#i-play"/></svg>Page 4 PLAYBACK</h2>
+  <h2><svg class="hi" style="color:#3ddc84" width="26" height="26"><use href="#i-play"/></svg>Page 4 PLAYBACK</h2>
   <p>Listen back to what you just recorded.</p>
-  <figure class="shot wide"><div class="scroll"><img src="images/playback.png" alt="Playback page with labels A to I" loading="lazy"></div><figcaption>Swipe sideways to see the whole page</figcaption></figure>
+  <figure class="shot wide split"><div class="half"><img src="images/playback.png" alt="Playback page with labels A to I (left half)" loading="lazy"></div><div class="half r"><img src="images/playback.png" alt="Playback page with labels A to I (right half)" loading="lazy"></div></figure>
   <ol class="labels alpha">
     <li><b>Takes</b>: one row per recording. LATEST is the one you just made and is picked automatically when you stop. Click a take to jump to its start.</li>
     <li><b>PREV TAKE</b></li>
@@ -186,8 +186,8 @@
 </section>
 
 <section id="sessions" class="card">
-  <h2><svg class="hi" style="color:#ffd23f"><use href="#i-folder"/></svg>SESSIONS: new session, or open an earlier recording</h2>
-  <figure class="shot wide"><div class="scroll"><img src="images/open-session.png" alt="Sessions window with labels A to E" loading="lazy"></div></figure>
+  <h2><svg class="hi" style="color:#ffd23f" width="26" height="26"><use href="#i-folder"/></svg>SESSIONS: new session, or open an earlier recording</h2>
+  <figure class="shot wide"><img src="images/open-session.png" alt="Sessions window with labels A to E" loading="lazy"></figure>
   <ol class="labels alpha">
     <li>Click a session to open it. Dated sessions come first (newest at the top), then other recent ones. The current session is saved before switching, without asking.</li>
     <li><b>NEW SESSION</b>: asks first (<b>YES, START NEW SESSION</b> or <b>CANCEL</b>), then makes a new dated session with the same tracks and none of the old recordings.</li>
@@ -199,13 +199,13 @@
 </section>
 
 <section id="move" class="card">
-  <h2><svg class="hi" style="color:#ffd23f"><use href="#i-drive"/></svg>Move a session to another drive (tech lead)</h2>
+  <h2><svg class="hi" style="color:#ffd23f" width="26" height="26"><use href="#i-drive"/></svg>Move a session to another drive (tech lead)</h2>
   <p><b>New sessions:</b> <b>SESSIONS &rsaquo; CHANGE FOLDER</b> and pick the drive. Every new session goes there from then on.</p>
   <p><b>An existing session and its recordings:</b></p>
   <div class="movediag" role="img" aria-label="Move: the .wav files leave the old folder and go to the new folder, so the old drive gets its space back. Copy would leave a second set behind.">
-    <div class="drv"><div class="lbl"><svg><use href="#i-drive"/></svg>Old drive</div><div class="fold"><span class="fn"><svg class="f"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files ghost"><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg></div><small>empty afterwards, space freed</small></div></div>
-    <div class="mv"><svg><use href="#i-arrow"/></svg><b>Move</b></div>
-    <div class="drv new"><div class="lbl"><svg><use href="#i-drive"/></svg>New drive</div><div class="fold"><span class="fn"><svg class="f"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files"><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg><svg><use href="#i-wav"/></svg></div><small>.rpp + every .wav</small></div></div>
+    <div class="drv"><div class="lbl"><svg width="36" height="36"><use href="#i-drive"/></svg>Old drive</div><div class="fold"><span class="fn"><svg class="f" width="20" height="20"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files ghost"><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg></div><small>empty afterwards, space freed</small></div></div>
+    <div class="mv"><svg width="36" height="36"><use href="#i-arrow"/></svg><b>Move</b></div>
+    <div class="drv new"><div class="lbl"><svg width="36" height="36"><use href="#i-drive"/></svg>New drive</div><div class="fold"><span class="fn"><svg class="f" width="20" height="20"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files"><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg></div><small>.rpp + every .wav</small></div></div>
   </div>
   <p class="note">Tick <b>Move</b>, not <i>Copy</i>. Copy leaves a second full set of recordings on the old drive.</p>
   <ol>
@@ -218,7 +218,7 @@
 </section>
 
 <section id="help" class="card">
-  <h2><svg class="hi" style="color:#ff9f43"><use href="#i-help"/></svg>If something goes wrong</h2>
+  <h2><svg class="hi" style="color:#ff9f43" width="26" height="26"><use href="#i-help"/></svg>If something goes wrong</h2>
   <dl>
     <dt>Dashboard disappeared</dt><dd>Press <kbd>F12</kbd>. Pressing it while the dashboard is open does nothing, so it's safe.</dd>
     <dt>Meters don't move</dt><dd>Check the interface is on and connected, then REAPER <b>Options &rsaquo; Preferences &rsaquo; Audio &rsaquo; Device</b>.</dd>
@@ -229,5 +229,21 @@
 </main>
 <footer><a href="qr.html">Print the QR code</a></footer>
 
+<div class="lb" id="lb" role="dialog" aria-label="Enlarged screenshot"><button type="button" aria-label="Close">Close &times;</button><img alt=""></div>
+<script>
+// Tap a screenshot to see it full size; wide ones scroll sideways there.
+(function(){var lb=document.getElementById('lb'),big=lb.querySelector('img');
+document.querySelectorAll('figure.shot').forEach(function(f){
+  var s=document.createElement('span');s.className='hint';s.textContent='Tap to enlarge';f.appendChild(s);});
+document.querySelectorAll('figure.shot img').forEach(function(i){
+  i.addEventListener('click',function(){big.src=i.src;big.alt=i.alt;
+    var nw=i.naturalWidth,nh=i.naturalHeight,vw=innerWidth-24;
+    // short wide bars: real size so labels are readable (scroll sideways); others fit the screen
+    big.style.width=(nh<200?nw:Math.min(nw,vw))+'px';
+    lb.classList.add('open');document.body.style.overflow='hidden';});});
+function close(){lb.classList.remove('open');document.body.style.overflow='';}
+lb.addEventListener('click',function(e){if(e.target!==big)close();});
+addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+</script>
 </body>
 </html>
