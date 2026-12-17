@@ -92,7 +92,7 @@
   <h2><svg class="hi" style="color:#3ddc84" width="26" height="26"><use href="#i-check"/></svg>Before the service</h2>
   <ol>
     <li><b>Open REAPER.</b> The MT Dashboard opens at the bottom by itself. If it doesn't, or you closed it, press <kbd>F12</kbd>.</li>
-    <li><b>Start a session.</b> Click <b>SESSIONS &rsaquo; NEW SESSION</b>, then <b>YES, START NEW SESSION</b>. It is named by date for you (e.g. <code>2026-12-20 Sunday AM</code>) and keeps the same tracks as last time, so there is nothing to type. (Very first time only: click <b>+32 TRACKS</b> twice.)</li>
+    <li><b>Start a session.</b> Click <b>SESSIONS &rsaquo; NEW SESSION</b>, pick where to save it (this computer or a hard drive), then <b>YES, START NEW SESSION</b>. It goes in a <code>Reaper_MT</code> folder there, named by date (e.g. <code>2026-12-20 Sunday AM</code>), with its recordings right beside it, and keeps the same tracks as last time. (Very first time only: click <b>+32 TRACKS</b> twice.)</li>
     <li><b>Check levels.</b> Click <b>2 METERS</b> during soundcheck. Every channel in use should move. Each meter has the same colour as its track in REAPER (tracks with no colour are <span class="green">green</span>); near the top it turns <span class="yellow">yellow</span> on loud parts and then <span class="red">red</span>. If a channel keeps hitting red, tell the sound engineer (gain is set at the console, not here).
     <div class="meterguide" aria-label="Meter colour guide">
       <div><span class="bar" style="--h:45%;--c:#3ddc84"></span><b class="green">Good</b><small>mostly green</small></div>
@@ -100,14 +100,14 @@
       <div><span class="bar" style="--h:98%;--c:linear-gradient(#ff4d4d 0 12%,#ffd23f 12% 35%,#3ddc84 35%)"></span><b class="red">Too hot</b><small>tell the engineer</small></div>
       <div><span class="bar" style="--h:0%;--c:#3ddc84"></span><b>Not moving</b><small>check the mic/cable</small></div>
     </div></li>
-    <li><b>Check the time left</b> (box 10 on the button bar): how long you can record on the drive with the channels that are armed. <span class="yellow">Yellow</span> = under 2 hours, blinking <span class="red">red</span> = under 30 minutes: tell the tech lead before the service.</li>
+    <li><b>Check the time left</b> (box 12 on the button bar): how long you can record on the drive with the channels that are armed. <span class="yellow">Yellow</span> = under 2 hours, blinking <span class="red">red</span> = under 30 minutes: tell the tech lead before the service.</li>
     <li>Click <b>RESET MAX</b> just before the service, so the peak lights start clean.</li>
   </ol>
 </section>
 
 <section id="bar" class="card">
   <h2><svg class="hi" style="color:#4c8dff" width="26" height="26"><use href="#i-bar"/></svg>The button bar (the same on every page)</h2>
-  <figure class="shot wide split"><div class="half"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12 (left half)" loading="lazy"></div><div class="half r"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 12 (right half)" loading="lazy"></div></figure>
+  <figure class="shot wide split"><div class="half"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 14 (left half)" loading="lazy"></div><div class="half r"><img src="images/dashboard.png" alt="Dashboard button bar with numbered labels 1 to 14 (right half)" loading="lazy"></div></figure>
   <ol class="labels">
     <li><b>ARM ALL + REC</b>: start recording on every channel that has an input. While recording it says STOP RECORDING, and it asks before stopping.</li>
     <li><b>STOP</b></li>
@@ -117,7 +117,9 @@
     <li><b>SAVE</b>: save now. Sessions also save themselves after every take.</li>
     <li><b>SESSIONS</b>: start a new dated session or open an earlier one.</li>
     <li><b>ADD TRACK, +8, +32</b>: add tracks on the next free inputs. Setup only.</li>
+    <li><b>MULTI OUT / STEREO OUT</b>: the lit one is in use; click the other to switch. <b>MULTI</b> = each track plays out of its own console channel (track 5 to channel 5). <b>STEREO</b> = everything is mixed through REAPER's master and comes out of outputs 1-2. Each session remembers it.</li>
     <li><b>Pages</b>: 1 RECORD, 2 METERS, 3 MIXER, 4 PLAYBACK.</li>
+    <li><b>CPU / DISK</b>: how busy the computer is, and how much of the recording drive is still free, in %.</li>
     <li><b>Time left</b>: recording time left on the drive = free space &divide; (armed channels &times; sample rate &times; bit depth). It updates as you arm or disarm, and shows the free space and channel count underneath.</li>
     <li><b>RESET MAX</b>: clears the peak lights. Orange means some channels peaked (count shown).</li>
     <li><b>Clock</b>: white = stopped, <span class="green">green</span> = playing. While recording it becomes a blinking <span class="red">REC</span> timer showing how long the take is.</li>
@@ -192,8 +194,8 @@
   <figure class="shot wide"><img src="images/open-session.png" alt="Sessions window with labels A to E" loading="lazy"></figure>
   <ol class="labels alpha">
     <li>Click a session to open it. Dated sessions come first (newest at the top), then other recent ones. The current session is saved before switching, without asking.</li>
-    <li><b>NEW SESSION</b>: asks first (<b>YES, START NEW SESSION</b> or <b>CANCEL</b>), then makes a new dated session with the same tracks and none of the old recordings.</li>
-    <li><b>CHANGE FOLDER</b>: where new sessions are kept (tech lead only).</li>
+    <li><b>NEW SESSION</b>: asks where to save (a <code>Reaper_MT</code> folder is made there), then <b>YES, START NEW SESSION</b>, <b>PICK ANOTHER PLACE</b> or <b>CANCEL</b>. Same tracks, none of the old recordings.</li>
+    <li><b>CHANGE FOLDER</b>: where a session is saved if recording starts in one that was never saved.</li>
     <li><b>BROWSE&hellip;</b> finds one that isn't listed.</li>
     <li><b>CLOSE</b> (or press <kbd>Esc</kbd>).</li>
   </ol>
@@ -202,7 +204,7 @@
 
 <section id="move" class="card">
   <h2><svg class="hi" style="color:#ffd23f" width="26" height="26"><use href="#i-drive"/></svg>Move a session to another drive (tech lead)</h2>
-  <p><b>New sessions:</b> <b>SESSIONS &rsaquo; CHANGE FOLDER</b> and pick the drive. Every new session goes there from then on.</p>
+  <p><b>New sessions:</b> <b>NEW SESSION</b> asks where to save each one, so just pick the drive there. The session and its recordings stay together in <code>Reaper_MT</code> on that drive.</p>
   <p><b>An existing session and its recordings:</b></p>
   <div class="movediag" role="img" aria-label="Move: the .wav files leave the old folder and go to the new folder, so the old drive gets its space back. Copy would leave a second set behind.">
     <div class="drv"><div class="lbl"><svg width="36" height="36"><use href="#i-drive"/></svg>Old drive</div><div class="fold"><span class="fn"><svg class="f" width="20" height="20"><use href="#i-folder"/></svg>2026-12-20 Sunday AM</span><div class="files ghost"><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg><svg width="36" height="36"><use href="#i-wav"/></svg></div><small>empty afterwards, space freed</small></div></div>
